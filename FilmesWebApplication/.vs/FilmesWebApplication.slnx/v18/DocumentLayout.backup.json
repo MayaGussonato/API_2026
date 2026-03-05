@@ -1,0 +1,230 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\57039661837\\Desktop\\API_2026\\FilmesWebApplication\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8987C057-5B5B-FD4C-801A-733977FC26A5}|FilmesWebApplication\\FilmesWebApplication.csproj|c:\\users\\57039661837\\desktop\\api_2026\\filmeswebapplication\\filmeswebapplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8987C057-5B5B-FD4C-801A-733977FC26A5}|FilmesWebApplication\\FilmesWebApplication.csproj|solutionrelative:filmeswebapplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8987C057-5B5B-FD4C-801A-733977FC26A5}|FilmesWebApplication\\FilmesWebApplication.csproj|c:\\users\\57039661837\\desktop\\api_2026\\filmeswebapplication\\filmeswebapplication\\controllers\\filmecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8987C057-5B5B-FD4C-801A-733977FC26A5}|FilmesWebApplication\\FilmesWebApplication.csproj|solutionrelative:filmeswebapplication\\controllers\\filmecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8987C057-5B5B-FD4C-801A-733977FC26A5}|FilmesWebApplication\\FilmesWebApplication.csproj|c:\\users\\57039661837\\desktop\\api_2026\\filmeswebapplication\\filmeswebapplication\\models\\filme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8987C057-5B5B-FD4C-801A-733977FC26A5}|FilmesWebApplication\\FilmesWebApplication.csproj|solutionrelative:filmeswebapplication\\models\\filme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8987C057-5B5B-FD4C-801A-733977FC26A5}|FilmesWebApplication\\FilmesWebApplication.csproj|c:\\users\\57039661837\\desktop\\api_2026\\filmeswebapplication\\filmeswebapplication\\repositories\\filmerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8987C057-5B5B-FD4C-801A-733977FC26A5}|FilmesWebApplication\\FilmesWebApplication.csproj|solutionrelative:filmeswebapplication\\repositories\\filmerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8987C057-5B5B-FD4C-801A-733977FC26A5}|FilmesWebApplication\\FilmesWebApplication.csproj|c:\\users\\57039661837\\desktop\\api_2026\\filmeswebapplication\\filmeswebapplication\\repositories\\usuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8987C057-5B5B-FD4C-801A-733977FC26A5}|FilmesWebApplication\\FilmesWebApplication.csproj|solutionrelative:filmeswebapplication\\repositories\\usuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8987C057-5B5B-FD4C-801A-733977FC26A5}|FilmesWebApplication\\FilmesWebApplication.csproj|c:\\users\\57039661837\\desktop\\api_2026\\filmeswebapplication\\filmeswebapplication\\bdcontextfilme\\filmecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8987C057-5B5B-FD4C-801A-733977FC26A5}|FilmesWebApplication\\FilmesWebApplication.csproj|solutionrelative:filmeswebapplication\\bdcontextfilme\\filmecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8987C057-5B5B-FD4C-801A-733977FC26A5}|FilmesWebApplication\\FilmesWebApplication.csproj|c:\\users\\57039661837\\desktop\\api_2026\\filmeswebapplication\\filmeswebapplication\\dto\\filmedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8987C057-5B5B-FD4C-801A-733977FC26A5}|FilmesWebApplication\\FilmesWebApplication.csproj|solutionrelative:filmeswebapplication\\dto\\filmedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8987C057-5B5B-FD4C-801A-733977FC26A5}|FilmesWebApplication\\FilmesWebApplication.csproj|c:\\users\\57039661837\\desktop\\api_2026\\filmeswebapplication\\filmeswebapplication\\interfaces\\ifilmerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8987C057-5B5B-FD4C-801A-733977FC26A5}|FilmesWebApplication\\FilmesWebApplication.csproj|solutionrelative:filmeswebapplication\\interfaces\\ifilmerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8987C057-5B5B-FD4C-801A-733977FC26A5}|FilmesWebApplication\\FilmesWebApplication.csproj|c:\\users\\57039661837\\desktop\\api_2026\\filmeswebapplication\\filmeswebapplication\\interfaces\\iusuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8987C057-5B5B-FD4C-801A-733977FC26A5}|FilmesWebApplication\\FilmesWebApplication.csproj|solutionrelative:filmeswebapplication\\interfaces\\iusuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8987C057-5B5B-FD4C-801A-733977FC26A5}|FilmesWebApplication\\FilmesWebApplication.csproj|c:\\users\\57039661837\\desktop\\api_2026\\filmeswebapplication\\filmeswebapplication\\utils\\criptografia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8987C057-5B5B-FD4C-801A-733977FC26A5}|FilmesWebApplication\\FilmesWebApplication.csproj|solutionrelative:filmeswebapplication\\utils\\criptografia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8987C057-5B5B-FD4C-801A-733977FC26A5}|FilmesWebApplication\\FilmesWebApplication.csproj|c:\\users\\57039661837\\desktop\\api_2026\\filmeswebapplication\\filmeswebapplication\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8987C057-5B5B-FD4C-801A-733977FC26A5}|FilmesWebApplication\\FilmesWebApplication.csproj|solutionrelative:filmeswebapplication\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8987C057-5B5B-FD4C-801A-733977FC26A5}|FilmesWebApplication\\FilmesWebApplication.csproj|c:\\users\\57039661837\\desktop\\api_2026\\filmeswebapplication\\filmeswebapplication\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8987C057-5B5B-FD4C-801A-733977FC26A5}|FilmesWebApplication\\FilmesWebApplication.csproj|solutionrelative:filmeswebapplication\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8987C057-5B5B-FD4C-801A-733977FC26A5}|FilmesWebApplication\\FilmesWebApplication.csproj|c:\\users\\57039661837\\desktop\\api_2026\\filmeswebapplication\\filmeswebapplication\\interfaces\\igenerorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8987C057-5B5B-FD4C-801A-733977FC26A5}|FilmesWebApplication\\FilmesWebApplication.csproj|solutionrelative:filmeswebapplication\\interfaces\\igenerorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FilmeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\57039661837\\Desktop\\API_2026\\FilmesWebApplication\\FilmesWebApplication\\Repositories\\FilmeRepository.cs",
+              "RelativeDocumentMoniker": "FilmesWebApplication\\Repositories\\FilmeRepository.cs",
+              "ToolTip": "C:\\Users\\57039661837\\Desktop\\API_2026\\FilmesWebApplication\\FilmesWebApplication\\Repositories\\FilmeRepository.cs",
+              "RelativeToolTip": "FilmesWebApplication\\Repositories\\FilmeRepository.cs",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAswHYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T19:10:28.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Filme.cs",
+              "DocumentMoniker": "C:\\Users\\57039661837\\Desktop\\API_2026\\FilmesWebApplication\\FilmesWebApplication\\Models\\Filme.cs",
+              "RelativeDocumentMoniker": "FilmesWebApplication\\Models\\Filme.cs",
+              "ToolTip": "C:\\Users\\57039661837\\Desktop\\API_2026\\FilmesWebApplication\\FilmesWebApplication\\Models\\Filme.cs",
+              "RelativeToolTip": "FilmesWebApplication\\Models\\Filme.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwB4AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T19:09:05.43Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IGeneroRepository.cs",
+              "DocumentMoniker": "C:\\Users\\57039661837\\Desktop\\API_2026\\FilmesWebApplication\\FilmesWebApplication\\interfaces\\IGeneroRepository.cs",
+              "RelativeDocumentMoniker": "FilmesWebApplication\\interfaces\\IGeneroRepository.cs",
+              "ToolTip": "C:\\Users\\57039661837\\Desktop\\API_2026\\FilmesWebApplication\\FilmesWebApplication\\interfaces\\IGeneroRepository.cs",
+              "RelativeToolTip": "FilmesWebApplication\\interfaces\\IGeneroRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T19:02:46.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IFilmeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\57039661837\\Desktop\\API_2026\\FilmesWebApplication\\FilmesWebApplication\\interfaces\\IFilmeRepository.cs",
+              "RelativeDocumentMoniker": "FilmesWebApplication\\interfaces\\IFilmeRepository.cs",
+              "ToolTip": "C:\\Users\\57039661837\\Desktop\\API_2026\\FilmesWebApplication\\FilmesWebApplication\\interfaces\\IFilmeRepository.cs",
+              "RelativeToolTip": "FilmesWebApplication\\interfaces\\IFilmeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T19:02:43.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FilmeDTO.cs",
+              "DocumentMoniker": "C:\\Users\\57039661837\\Desktop\\API_2026\\FilmesWebApplication\\FilmesWebApplication\\DTO\\FilmeDTO.cs",
+              "RelativeDocumentMoniker": "FilmesWebApplication\\DTO\\FilmeDTO.cs",
+              "ToolTip": "C:\\Users\\57039661837\\Desktop\\API_2026\\FilmesWebApplication\\FilmesWebApplication\\DTO\\FilmeDTO.cs",
+              "RelativeToolTip": "FilmesWebApplication\\DTO\\FilmeDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T16:06:49.032Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FilmeController.cs",
+              "DocumentMoniker": "C:\\Users\\57039661837\\Desktop\\API_2026\\FilmesWebApplication\\FilmesWebApplication\\Controllers\\FilmeController.cs",
+              "RelativeDocumentMoniker": "FilmesWebApplication\\Controllers\\FilmeController.cs",
+              "ToolTip": "C:\\Users\\57039661837\\Desktop\\API_2026\\FilmesWebApplication\\FilmesWebApplication\\Controllers\\FilmeController.cs",
+              "RelativeToolTip": "FilmesWebApplication\\Controllers\\FilmeController.cs",
+              "ViewState": "AgIAAKUAAAAAAAAAAAAmwLcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T12:09:37.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LoginDTO.cs",
+              "DocumentMoniker": "C:\\Users\\57039661837\\Desktop\\API_2026\\FilmesWebApplication\\FilmesWebApplication\\DTO\\LoginDTO.cs",
+              "RelativeDocumentMoniker": "FilmesWebApplication\\DTO\\LoginDTO.cs",
+              "ToolTip": "C:\\Users\\57039661837\\Desktop\\API_2026\\FilmesWebApplication\\FilmesWebApplication\\DTO\\LoginDTO.cs",
+              "RelativeToolTip": "FilmesWebApplication\\DTO\\LoginDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T17:33:06.661Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FilmeContext.cs",
+              "DocumentMoniker": "C:\\Users\\57039661837\\Desktop\\API_2026\\FilmesWebApplication\\FilmesWebApplication\\BdContextFilme\\FilmeContext.cs",
+              "RelativeDocumentMoniker": "FilmesWebApplication\\BdContextFilme\\FilmeContext.cs",
+              "ToolTip": "C:\\Users\\57039661837\\Desktop\\API_2026\\FilmesWebApplication\\FilmesWebApplication\\BdContextFilme\\FilmeContext.cs",
+              "RelativeToolTip": "FilmesWebApplication\\BdContextFilme\\FilmeContext.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowBIAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T16:43:34.66Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\57039661837\\Desktop\\API_2026\\FilmesWebApplication\\FilmesWebApplication\\Program.cs",
+              "RelativeDocumentMoniker": "FilmesWebApplication\\Program.cs",
+              "ToolTip": "C:\\Users\\57039661837\\Desktop\\API_2026\\FilmesWebApplication\\FilmesWebApplication\\Program.cs",
+              "RelativeToolTip": "FilmesWebApplication\\Program.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAAAHMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T14:48:28.591Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UsuarioController.cs",
+              "DocumentMoniker": "C:\\Users\\57039661837\\Desktop\\API_2026\\FilmesWebApplication\\FilmesWebApplication\\Controllers\\UsuarioController.cs",
+              "RelativeDocumentMoniker": "FilmesWebApplication\\Controllers\\UsuarioController.cs",
+              "ToolTip": "C:\\Users\\57039661837\\Desktop\\API_2026\\FilmesWebApplication\\FilmesWebApplication\\Controllers\\UsuarioController.cs",
+              "RelativeToolTip": "FilmesWebApplication\\Controllers\\UsuarioController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAzwBEAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T14:38:46.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UsuarioRepository.cs",
+              "DocumentMoniker": "C:\\Users\\57039661837\\Desktop\\API_2026\\FilmesWebApplication\\FilmesWebApplication\\Repositories\\UsuarioRepository.cs",
+              "RelativeDocumentMoniker": "FilmesWebApplication\\Repositories\\UsuarioRepository.cs",
+              "ToolTip": "C:\\Users\\57039661837\\Desktop\\API_2026\\FilmesWebApplication\\FilmesWebApplication\\Repositories\\UsuarioRepository.cs",
+              "RelativeToolTip": "FilmesWebApplication\\Repositories\\UsuarioRepository.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwCYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T14:27:15.639Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Criptografia.cs",
+              "DocumentMoniker": "C:\\Users\\57039661837\\Desktop\\API_2026\\FilmesWebApplication\\FilmesWebApplication\\Utils\\Criptografia.cs",
+              "RelativeDocumentMoniker": "FilmesWebApplication\\Utils\\Criptografia.cs",
+              "ToolTip": "C:\\Users\\57039661837\\Desktop\\API_2026\\FilmesWebApplication\\FilmesWebApplication\\Utils\\Criptografia.cs",
+              "RelativeToolTip": "FilmesWebApplication\\Utils\\Criptografia.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T14:18:34.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IUsuarioRepository.cs",
+              "DocumentMoniker": "C:\\Users\\57039661837\\Desktop\\API_2026\\FilmesWebApplication\\FilmesWebApplication\\interfaces\\IUsuarioRepository.cs",
+              "RelativeDocumentMoniker": "FilmesWebApplication\\interfaces\\IUsuarioRepository.cs",
+              "ToolTip": "C:\\Users\\57039661837\\Desktop\\API_2026\\FilmesWebApplication\\FilmesWebApplication\\interfaces\\IUsuarioRepository.cs",
+              "RelativeToolTip": "FilmesWebApplication\\interfaces\\IUsuarioRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T14:12:45.083Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
